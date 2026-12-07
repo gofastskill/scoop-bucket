@@ -1,16 +1,16 @@
 {
-  "version": "0.9.281",
+  "version": "0.9.282",
   "description": "Skill package manager and operational toolkit",
   "homepage": "https://gofastskill.com",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://get.gofastskill.com/fastskill/v/0.9.281/fastskill-x86_64-pc-windows-msvc.zip",
-      "hash": "db796bd00516aeb67cbfb7b2e484b34eff416a3f9dc2e0c18481d4498f3acc2d"
+      "url": "https://get.gofastskill.com/fastskill/v/0.9.282/fastskill-x86_64-pc-windows-msvc.zip",
+      "hash": "dba3d56c4ce1063eca7f882d4a703e353161ba1b45668242f8c69c1052bbd3ae"
     },
     "arm64": {
-      "url": "https://get.gofastskill.com/fastskill/v/0.9.281/fastskill-aarch64-pc-windows-msvc.zip",
-      "hash": "c46c376f35841ce50427bce7a3690d922a1fa7b19169def349dcd3e5ed596321"
+      "url": "https://get.gofastskill.com/fastskill/v/0.9.282/fastskill-aarch64-pc-windows-msvc.zip",
+      "hash": "8c9091e9a8959f2ef360e61d4c81493d42ac4de57447299b9deefca9972f7e6e"
     }
   },
   "bin": "fastskill.exe"
